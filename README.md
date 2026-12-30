@@ -3,6 +3,10 @@
 ## I. Professional IT Certification
 
 #### 2026
+* **<ins>AMAZON WEB SERVICES (AWS) Certified AI Practitioner - Amazon Web Services (Earned: December 2026)</ins>**, 2026. Credential ID: 6322b3ec8f97415a93df2d23dd7cb5c4 [[Credential URL](https://www.credly.com/badges/5a15d1f6-7d43-4f6d-a00d-dad5076bd7b4/public_url)]:
+    - Certification Name: AWS Certified AI Practitioner
+    - Issuing Organisation: Amazon Web Services
+    - Date Earned: December 2026
 * **<ins>PEARSON  IT Specialist: Data Analytics Certification - Certiport, a Pearson VUE Business (Earned: August 2026)</ins>**, 2026. Credential ID: w9hVs-Farc [[Credential URL](https://www.credly.com/badges/b07dad91-be42-4f3a-9eef-cb308e6296d8/public_url)]:
     - Certification Name: IT Specialist: Data Analytics
     - Issuing Organisation: Certiport, a Pearson VUE Business
